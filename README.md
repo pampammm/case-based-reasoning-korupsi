@@ -7,7 +7,7 @@ Sistem CBR berbasis Python untuk menganalisis dan memprediksi putusan pengadilan
 | Item | Detail |
 |------|--------|
 | Mata Kuliah | Penalaran Komputer |
-| Domain | Pidana Khusus Korupsi |
+| Domain | Pidana Khusus Korupsi Negara |
 | Model | TF-IDF + Support Vector Machine (SVM) |
 | Dataset | 35 putusan MA RI |
 | Sumber Data | [putusan3.mahkamahagung.go.id](https://putusan3.mahkamahagung.go.id) |
