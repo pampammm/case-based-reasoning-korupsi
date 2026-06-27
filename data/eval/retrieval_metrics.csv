@@ -1,0 +1,3 @@
+model,accuracy,precision,recall,f1_score,dataset
+TF-IDF + SVM (Retrieval),0.9714,0.9723,0.9714,0.9669,Full (35 kasus)
+TF-IDF + SVM (Prediksi Demo),0.8,0.64,0.8,0.7111,5 kasus demo

@@ -1,0 +1,323 @@
+[
+  {
+    "query_id": "q001",
+    "query": "terdakwa melakukan korupsi dana APBD memperkaya diri sendiri merugikan keuangan negara pejabat daerah",
+    "ground_truth": [
+      "case_001",
+      "case_003",
+      "case_005"
+    ],
+    "expected_label": "bersalah",
+    "top_5_results": [
+      {
+        "case_id": "case_003",
+        "no_perkara": "2054 k/pid.sus/2023",
+        "terdakwa": "rizano loekman bin loekman djaelan",
+        "label": "bersalah",
+        "similarity": 0.0982
+      },
+      {
+        "case_id": "case_008",
+        "no_perkara": "2391 k/pid.sus/2016",
+        "terdakwa": "ditahan",
+        "label": "bersalah",
+        "similarity": 0.0808
+      },
+      {
+        "case_id": "case_031",
+        "no_perkara": "4189 k/pid.sus/2024",
+        "terdakwa": "astan labuga, s.sos",
+        "label": "bersalah",
+        "similarity": 0.077
+      },
+      {
+        "case_id": "case_010",
+        "no_perkara": "6604 k/pid.sus/2022",
+        "terdakwa": "runai, s.p.",
+        "label": "bersalah",
+        "similarity": 0.0455
+      },
+      {
+        "case_id": "case_017",
+        "no_perkara": "4299 k/pid.sus/2023",
+        "terdakwa": "drs. h. muhammad sabir",
+        "label": "bersalah",
+        "similarity": 0.0441
+      }
+    ]
+  },
+  {
+    "query_id": "q002",
+    "query": "terdakwa terbukti korupsi pengadaan barang dan jasa pemerintah mark up anggaran",
+    "ground_truth": [
+      "case_002",
+      "case_004"
+    ],
+    "expected_label": "bersalah",
+    "top_5_results": [
+      {
+        "case_id": "case_013",
+        "no_perkara": "7184 k/pid.sus/2022",
+        "terdakwa": "sudarto, m.si. m.ec. dev., mappi cert bin h. komari",
+        "label": "bersalah",
+        "similarity": 0.1069
+      },
+      {
+        "case_id": "case_033",
+        "no_perkara": "4668 k/pid.sus/2020",
+        "terdakwa": "agus anwar, s.sos. bin h. ujang dira",
+        "label": "bersalah",
+        "similarity": 0.0911
+      },
+      {
+        "case_id": "case_031",
+        "no_perkara": "4189 k/pid.sus/2024",
+        "terdakwa": "astan labuga, s.sos",
+        "label": "bersalah",
+        "similarity": 0.0553
+      },
+      {
+        "case_id": "case_025",
+        "no_perkara": "8/pid.sus-tpk/2023",
+        "terdakwa": "hernanto wiryomijoyoaliasradenhernanto",
+        "label": "bersalah",
+        "similarity": 0.0482
+      },
+      {
+        "case_id": "case_010",
+        "no_perkara": "6604 k/pid.sus/2022",
+        "terdakwa": "runai, s.p.",
+        "label": "bersalah",
+        "similarity": 0.0389
+      }
+    ]
+  },
+  {
+    "query_id": "q003",
+    "query": "terdakwa tidak terbukti melakukan tindak pidana korupsi dibebaskan dari segala dakwaan",
+    "ground_truth": [
+      "case_002"
+    ],
+    "expected_label": "bebas",
+    "top_5_results": [
+      {
+        "case_id": "case_013",
+        "no_perkara": "7184 k/pid.sus/2022",
+        "terdakwa": "sudarto, m.si. m.ec. dev., mappi cert bin h. komari",
+        "label": "bersalah",
+        "similarity": 0.1838
+      },
+      {
+        "case_id": "case_010",
+        "no_perkara": "6604 k/pid.sus/2022",
+        "terdakwa": "runai, s.p.",
+        "label": "bersalah",
+        "similarity": 0.1371
+      },
+      {
+        "case_id": "case_017",
+        "no_perkara": "4299 k/pid.sus/2023",
+        "terdakwa": "drs. h. muhammad sabir",
+        "label": "bersalah",
+        "similarity": 0.1298
+      },
+      {
+        "case_id": "case_018",
+        "no_perkara": "1053 k/pid.sus/2023",
+        "terdakwa": "farida binti h. rauf",
+        "label": "bersalah",
+        "similarity": 0.1208
+      },
+      {
+        "case_id": "case_024",
+        "no_perkara": "4993 k/pid.sus/2023",
+        "terdakwa": "bidardi",
+        "label": "bersalah",
+        "similarity": 0.1036
+      }
+    ]
+  },
+  {
+    "query_id": "q004",
+    "query": "korupsi dana bantuan sosial bansos penyalahgunaan wewenang jabatan kepala dinas",
+    "ground_truth": [
+      "case_001",
+      "case_006"
+    ],
+    "expected_label": "bersalah",
+    "top_5_results": [
+      {
+        "case_id": "case_034",
+        "no_perkara": "5009 k/pid.sus/2025",
+        "terdakwa": "harvey moeis",
+        "label": "bersalah",
+        "similarity": 0.0604
+      },
+      {
+        "case_id": "case_031",
+        "no_perkara": "4189 k/pid.sus/2024",
+        "terdakwa": "astan labuga, s.sos",
+        "label": "bersalah",
+        "similarity": 0.0504
+      },
+      {
+        "case_id": "case_028",
+        "no_perkara": "2546 k/pid.sus/2024",
+        "terdakwa": "tersebut berada di",
+        "label": "bersalah",
+        "similarity": 0.0412
+      },
+      {
+        "case_id": "case_008",
+        "no_perkara": "2391 k/pid.sus/2016",
+        "terdakwa": "ditahan",
+        "label": "bersalah",
+        "similarity": 0.0402
+      },
+      {
+        "case_id": "case_012",
+        "no_perkara": "2341 k/pid.sus/2023",
+        "terdakwa": "stanley ma anak dari simin",
+        "label": "bersalah",
+        "similarity": 0.0112
+      }
+    ]
+  },
+  {
+    "query_id": "q005",
+    "query": "tindak pidana korupsi proyek infrastruktur manipulasi laporan keuangan kerugian negara",
+    "ground_truth": [
+      "case_007",
+      "case_008"
+    ],
+    "expected_label": "bersalah",
+    "top_5_results": [
+      {
+        "case_id": "case_003",
+        "no_perkara": "2054 k/pid.sus/2023",
+        "terdakwa": "rizano loekman bin loekman djaelan",
+        "label": "bersalah",
+        "similarity": 0.1301
+      },
+      {
+        "case_id": "case_031",
+        "no_perkara": "4189 k/pid.sus/2024",
+        "terdakwa": "astan labuga, s.sos",
+        "label": "bersalah",
+        "similarity": 0.0579
+      },
+      {
+        "case_id": "case_027",
+        "no_perkara": "2358 k/pid.sus/2024",
+        "terdakwa": "tersebut berada",
+        "label": "bersalah",
+        "similarity": 0.0544
+      },
+      {
+        "case_id": "case_026",
+        "no_perkara": "2356 k/pid.sus/2024",
+        "terdakwa": "tersebut berada di",
+        "label": "bersalah",
+        "similarity": 0.0504
+      },
+      {
+        "case_id": "case_012",
+        "no_perkara": "2341 k/pid.sus/2023",
+        "terdakwa": "stanley ma anak dari simin",
+        "label": "bersalah",
+        "similarity": 0.0291
+      }
+    ]
+  },
+  {
+    "query_id": "q006",
+    "query": "terdakwa anggota dewan perwakilan rakyat menerima suap gratifikasi proyek pemerintah",
+    "ground_truth": [
+      "case_001",
+      "case_009"
+    ],
+    "expected_label": "bersalah",
+    "top_5_results": [
+      {
+        "case_id": "case_013",
+        "no_perkara": "7184 k/pid.sus/2022",
+        "terdakwa": "sudarto, m.si. m.ec. dev., mappi cert bin h. komari",
+        "label": "bersalah",
+        "similarity": 0.0776
+      },
+      {
+        "case_id": "case_026",
+        "no_perkara": "2356 k/pid.sus/2024",
+        "terdakwa": "tersebut berada di",
+        "label": "bersalah",
+        "similarity": 0.0636
+      },
+      {
+        "case_id": "case_027",
+        "no_perkara": "2358 k/pid.sus/2024",
+        "terdakwa": "tersebut berada",
+        "label": "bersalah",
+        "similarity": 0.062
+      },
+      {
+        "case_id": "case_010",
+        "no_perkara": "6604 k/pid.sus/2022",
+        "terdakwa": "runai, s.p.",
+        "label": "bersalah",
+        "similarity": 0.0191
+      },
+      {
+        "case_id": "case_035",
+        "no_perkara": "5563 k/pid.sus/2024",
+        "terdakwa": "sangkot azhar rambe",
+        "label": "bersalah",
+        "similarity": 0.018
+      }
+    ]
+  },
+  {
+    "query_id": "q007",
+    "query": "korupsi dana hibah olahraga KONI penyalahgunaan anggaran daerah kalimantan",
+    "ground_truth": [
+      "case_001"
+    ],
+    "expected_label": "bersalah",
+    "top_5_results": [
+      {
+        "case_id": "case_031",
+        "no_perkara": "4189 k/pid.sus/2024",
+        "terdakwa": "astan labuga, s.sos",
+        "label": "bersalah",
+        "similarity": 0.1337
+      },
+      {
+        "case_id": "case_012",
+        "no_perkara": "2341 k/pid.sus/2023",
+        "terdakwa": "stanley ma anak dari simin",
+        "label": "bersalah",
+        "similarity": 0.0132
+      },
+      {
+        "case_id": "case_035",
+        "no_perkara": "5563 k/pid.sus/2024",
+        "terdakwa": "sangkot azhar rambe",
+        "label": "bersalah",
+        "similarity": 0.0123
+      },
+      {
+        "case_id": "case_024",
+        "no_perkara": "4993 k/pid.sus/2023",
+        "terdakwa": "bidardi",
+        "label": "bersalah",
+        "similarity": 0.0122
+      },
+      {
+        "case_id": "case_010",
+        "no_perkara": "6604 k/pid.sus/2022",
+        "terdakwa": "runai, s.p.",
+        "label": "bersalah",
+        "similarity": 0.0119
+      }
+    ]
+  }
+]
